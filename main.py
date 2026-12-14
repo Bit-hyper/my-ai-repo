@@ -1,1 +1,1 @@
-iam ai
+print("Hello, World!")
